@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: Trustworthy Deep Learning for Seismic Fault Interpretation
+message: If you use this software, please cite the accompanying manuscript.
+authors:
+  - family-names: Elwaheidi
+    given-names: Mahmoud M.
+    affiliation: King Saud University
+    orcid: https://orcid.org/0000-0003-4863-3184
+license: MIT
